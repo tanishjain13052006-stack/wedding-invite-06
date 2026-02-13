@@ -1,0 +1,66 @@
+html,body{
+  margin:0;
+  padding:0;
+  height:100%;
+  background:black;
+  font-family:sans-serif;
+  overflow-x:hidden;
+}
+
+/* VIDEO — visible */
+#mainVideo{
+  position:fixed;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  height:100vh;
+  width:auto;
+  z-index:0;           /* IMPORTANT */
+  pointer-events:none;
+}
+
+/* SCROLL CONTENT */
+#scrollContainer{
+  position:relative;
+  z-index:1;
+}
+
+.section{
+  height:100vh;
+  width:100%;
+}
+
+/* TAP */
+#tapLayer{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:22px;
+  z-index:10;
+  background:rgba(0,0,0,0.18);
+}
+
+/* SCROLL HINT */
+#scrollHint{
+  position:fixed;
+  bottom:18px;
+  left:50%;
+  transform:translateX(-50%);
+  color:white;
+  z-index:20;
+  font-size:14px;
+}
+
+/* SCRATCH */
+.scratch-canvas{
+  position:fixed;
+  top:45vh;
+  left:10vw;
+  width:80vw;
+  height:30vh;
+  z-index:15;
+  display:none;
+}
